@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hồ sơ cá nhân - ThS. Phạm Thị Kim Quyên</title>
+  <meta name="description" content="Hồ sơ cá nhân và hoạt động nghiên cứu của ThS. Phạm Thị Kim Quyên - Giảng viên Khoa Khoa học Thực phẩm và Sức khỏe, Trường Đại học Kiên Giang." />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    /* Simple custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0b1120;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1f2937;
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #4b5563;
+    }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen">
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-40 border-b border-slate-800 bg-slate-950/80 backdrop-blur">
+    <div class="max-w-6xl mx-auto flex items-center justify-between px-4 py-3">
+      <div class="flex items-center gap-3">
+        <div class="h-9 w-9 rounded-full bg-gradient-to-tr from-emerald-400 via-sky-400 to-indigo-500 flex items-center justify-center text-slate-950 font-bold text-lg">Q</div>
+        <div>
+          <div class="font-semibold tracking-tight">ThS. PHẠM THỊ KIM QUYÊN</div>
+          <div class="text-xs text-slate-400">Giảng viên · Trường Đại học Kiên Giang</div>
+        </div>
+      </div>
+
+      <button id="nav-toggle" class="md:hidden inline-flex items-center justify-center rounded-md border border-slate-700 px-3 py-1.5 text-xs text-slate-200 hover:bg-slate-800" aria-label="Mở menu">
+        Menu
+      </button>
+
+      <nav id="nav-menu" class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
+        <a href="#about" class="nav-link hover:text-emerald-400">Giới thiệu</a>
+        <a href="#experience" class="nav-link hover:text-emerald-400">Quá trình làm việc</a>
+        <a href="#research" class="nav-link hover:text-emerald-400">Nghiên cứu khoa học</a>
+        <a href="#contact" class="nav-link hover:text-emerald-400">Liên hệ</a>
+      </nav>
+    </div>
+
+    <!-- Mobile nav -->
+    <div id="nav-menu-mobile" class="md:hidden hidden border-t border-slate-800 bg-slate-950/95 backdrop-blur">
+      <nav class="max-w-6xl mx-auto px-4 py-3 flex flex-col gap-2 text-sm font-medium text-slate-300">
+        <a href="#about" class="nav-link block py-1">Giới thiệu</a>
+        <a href="#experience" class="nav-link block py-1">Quá trình làm việc</a>
+        <a href="#research" class="nav-link block py-1">Nghiên cứu khoa học</a>
+        <a href="#contact" class="nav-link block py-1">Liên hệ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-10 md:py-14 grid gap-10 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1.8fr)]">
+    <!-- Left Column: Profile -->
+    <section aria-labelledby="profile-heading" class="space-y-6 self-start">
+      <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-6 shadow-lg shadow-emerald-500/5">
+        <h1 id="profile-heading" class="text-xl font-semibold tracking-tight text-slate-50 mb-4">
+          LÝ LỊCH CÁ NHÂN
+        </h1>
+        <div class="flex flex-col items-start gap-4 sm:flex-row sm:items-center mb-5">
+          <div class="relative h-24 w-24 rounded-2xl bg-gradient-to-tr from-emerald-400 via-sky-400 to-indigo-500 p-[2px]">
+            <div class="h-full w-full rounded-2xl bg-slate-950 flex items-center justify-center text-3xl font-bold text-emerald-300">
+              Q
+            </div>
+          </div>
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-[0.18em] text-emerald-400 mb-1">
+              Thạc sĩ Công nghệ thực phẩm
+            </p>
+            <h2 class="text-2xl font-semibold tracking-tight">PHẠM THỊ KIM QUYÊN</h2>
+            <p class="text-sm text-slate-400 mt-1">Giảng viên, Khoa Khoa học Thực phẩm và Sức khỏe<br/>Trường Đại học Kiên Giang</p>
+          </div>
+        </div>
+
+        <dl class="space-y-2 text-sm">
+          <div class="flex gap-2">
+            <dt class="w-40 shrink-0 text-slate-400">Ngày sinh</dt>
+            <dd>07/09/1988</dd>
+          </div>
+          <div class="flex gap-2">
+            <dt class="w-40 shrink-0 text-slate-400">Giới tính</dt>
+            <dd>Nữ</dd>
+          </div>
+          <div class="flex gap-2">
+            <dt class="w-40 shrink-0 text-slate-400">Nơi sinh</dt>
+            <dd>An Giang</dd>
+          </div>
+          <div class="flex gap-2">
+            <dt class="w-40 shrink-0 text-slate-400">Điện thoại</dt>
+            <dd><a href="tel:0989070988" class="text-emerald-400 hover:underline">0989 070 988</a></dd>
+          </div>
+          <div class="flex gap-2">
+            <dt class="w-40 shrink-0 text-slate-400">Email</dt>
+            <dd><a href="mailto:ptkquyen@vnkgu.edu.vn" class="text-emerald-400 hover:underline">ptkquyen@vnkgu.edu.vn</a></dd>
+          </div>
+          <div class="flex gap-2">
+            <dt class="w-40 shrink-0 text-slate-400">Nghề nghiệp</dt>
+            <dd>Giảng viên, Trường Đại học Kiên Giang</dd>
+          </div>
+          <div class="flex gap-2">
+            <dt class="w-40 shrink-0 text-slate-400">Đơn vị công tác</dt>
+            <dd>Khoa Khoa học Thực phẩm và Sức khỏe</dd>
+          </div>
+          <div class="flex gap-2">
+            <dt class="w-40 shrink-0 text-slate-400">Trình độ</dt>
+            <dd>Thạc sĩ Công nghệ thực phẩm</dd>
+          </div>
+        </dl>
+      </div>
+
+      <!-- Quick info cards -->
+      <div class="grid gap-4 sm:grid-cols-2">
+        <div class="rounded-xl border border-slate-800 bg-slate-900/40 p-4">
+          <p class="text-xs font-semibold uppercase tracking-[0.18em] text-emerald-400 mb-2">LĨNH VỰC GIẢNG DẠY</p>
+          <p class="text-sm text-slate-200">Công nghệ thực phẩm, Khoa học thực phẩm, bảo quản và chế biến nông sản – thực phẩm.</p>
+        </div>
+        <div class="rounded-xl border border-slate-800 bg-slate-900/40 p-4">
+          <p class="text-xs font-semibold uppercase tracking-[0.18em] text-emerald-400 mb-2">HƯỚNG NGHIÊN CỨU</p>
+          <p class="text-sm text-slate-200">Phát triển sản phẩm giá trị gia tăng, lên men thực phẩm, tận dụng phụ phẩm nông nghiệp.</p>
+        </div>
+      </div>
+
+      <!-- Contact section -->
+      <section id="contact" aria-labelledby="contact-heading" class="rounded-2xl border border-slate-800 bg-slate-900/40 p-6 space-y-4">
+        <div class="flex items-center justify-between gap-3">
+          <div>
+            <h2 id="contact-heading" class="text-sm font-semibold tracking-tight">Liên hệ</h2>
+            <p class="text-xs text-slate-400 mt-1">Sẵn sàng hợp tác nghiên cứu và trao đổi học thuật.</p>
+          </div>
+          <a href="mailto:ptkquyen@vnkgu.edu.vn" class="inline-flex items-center gap-1 rounded-full border border-emerald-500/60 bg-emerald-500/10 px-3 py-1.5 text-xs font-medium text-emerald-300 hover:bg-emerald-500/20">Gửi email</a>
+        </div>
+        <div class="space-y-2 text-xs text-slate-300">
+          <p><span class="text-slate-500">Địa chỉ cơ quan:</span> Khoa Khoa học Thực phẩm và Sức khỏe, Trường Đại học Kiên Giang, Tỉnh Kiên Giang.</p>
+        </div>
+      </section>
+    </section>
+
+    <!-- Right Column: Main Content -->
+    <section class="space-y-10">
+      <!-- About -->
+      <section id="about" aria-labelledby="about-heading" class="rounded-2xl border border-slate-800 bg-slate-900/40 p-6 lg:p-7">
+        <div class="flex items-start justify-between gap-4 mb-4">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-[0.18em] text-emerald-400 mb-1">GIỚI THIỆU</p>
+            <h2 id="about-heading" class="text-lg font-semibold tracking-tight">Tóm tắt hồ sơ</h2>
+          </div>
+        </div>
+        <div class="prose prose-invert max-w-none text-sm leading-relaxed">
+          <p>
+            Giảng viên Khoa Khoa học Thực phẩm và Sức khỏe, Trường Đại học Kiên Giang, tốt nghiệp Thạc sĩ Công nghệ thực phẩm tại Trường Đại học Cần Thơ. Có kinh nghiệm giảng dạy và nghiên cứu trong lĩnh vực công nghệ – khoa học thực phẩm, đặc biệt là phát triển các sản phẩm giá trị gia tăng từ nguồn nguyên liệu địa phương và các quy trình lên men thực phẩm.
+          </p>
+          <p>
+            Trong quá trình công tác, đã tham gia nhiều đề tài nghiên cứu khoa học cấp cơ sở và cấp huyện, tập trung vào khai thác nguồn nguyên liệu bản địa như trái giác, hoa dừa nước, hạt sen, chuối xiêm, lá giang và các loại rau quả tại Kiên Giang, nhằm nâng cao giá trị sản phẩm và góp phần phát triển kinh tế địa phương.
+          </p>
+        </div>
+      </section>
+
+      <!-- Experience -->
+      <section id="experience" aria-labelledby="exp-heading" class="rounded-2xl border border-slate-800 bg-slate-900/40 p-6 lg:p-7">
+        <div class="flex items-start justify-between gap-4 mb-4">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-[0.18em] text-emerald-400 mb-1">QUÁ TRÌNH LÀM VIỆC</p>
+            <h2 id="exp-heading" class="text-lg font-semibold tracking-tight">Tóm tắt quá trình công tác</h2>
+          </div>
+        </div>
+        <ol class="relative border-s border-slate-800 pl-4 space-y-6 text-sm">
+          <li class="relative">
+            <div class="absolute -left-[9px] top-1 h-2 w-2 rounded-full bg-emerald-400"></div>
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <div class="font-medium text-slate-50">Học Thạc sĩ Công nghệ thực phẩm</div>
+              <div class="text-xs text-slate-400">09/2011 – 10/2013</div>
+            </div>
+            <div class="text-xs text-slate-400 mt-0.5">Trường Đại học Cần Thơ</div>
+            <p class="mt-1 text-slate-200">Nghiên cứu và học tập chuyên sâu về Công nghệ thực phẩm.</p>
+          </li>
+          <li class="relative">
+            <div class="absolute -left-[9px] top-1 h-2 w-2 rounded-full bg-emerald-400"></div>
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <div class="font-medium text-slate-50">Giảng viên</div>
+              <div class="text-xs text-slate-400">04/2014 – 12/2014</div>
+            </div>
+            <div class="text-xs text-slate-400 mt-0.5">Trường Đại học Nha Trang – Phân hiệu tại Kiên Giang</div>
+            <p class="mt-1 text-slate-200">Giảng dạy các học phần thuộc lĩnh vực công nghệ và khoa học thực phẩm.</p>
+          </li>
+          <li class="relative">
+            <div class="absolute -left-[9px] top-1 h-2 w-2 rounded-full bg-emerald-400"></div>
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <div class="font-medium text-slate-50">Giảng viên Khoa Khoa học Thực phẩm và Sức khỏe</div>
+              <div class="text-xs text-slate-400">01/2015 – nay</div>
+            </div>
+            <div class="text-xs text-slate-400 mt-0.5">Trường Đại học Kiên Giang (trước đây: Khoa Công nghệ sinh học; Khoa Khoa học Biển &amp; Công nghệ thực phẩm)</div>
+            <p class="mt-1 text-slate-200">Giảng dạy, hướng dẫn sinh viên và tham gia nhiều đề tài nghiên cứu khoa học liên quan đến công nghệ và khoa học thực phẩm.</p>
+          </li>
+        </ol>
+      </section>
+
+      <!-- Research -->
+      <section id="research" aria-labelledby="research-heading" class="rounded-2xl border border-slate-800 bg-slate-900/40 p-6 lg:p-7">
+        <div class="flex flex-wrap items-start justify-between gap-4 mb-5">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-[0.18em] text-emerald-400 mb-1">NGHIÊN CỨU KHOA HỌC</p>
+            <h2 id="research-heading" class="text-lg font-semibold tracking-tight">Đề tài đã thực hiện / tham gia</h2>
+          </div>
+        </div>
+
+        <!-- Filters -->
+        <div class="flex flex-wrap items-center gap-3 mb-4 text-xs">
+          <span class="text-slate-400">Lọc theo:</span>
+          <div class="flex flex-wrap gap-2">
+            <button data-filter="all" class="filter-chip rounded-full border border-slate-700 bg-slate-900/80 px-3 py-1 text-xs font-medium text-slate-200 hover:border-emerald-500">Tất cả</button>
+            <button data-filter="Hoàn thành" class="filter-chip rounded-full border border-slate-700 bg-slate-900/80 px-3 py-1 text-xs font-medium text-slate-200 hover:border-emerald-500">Hoàn thành</button>
+            <button data-filter="Đang thực hiện" class="filter-chip rounded-full border border-slate-700 bg-slate-900/80 px-3 py-1 text-xs font-medium text-slate-200 hover:border-emerald-500">Đang thực hiện</button>
+          </div>
+        </div>
+
+        <div class="overflow-x-auto rounded-xl border border-slate-800 bg-slate-950/40">
+          <table class="min-w-full text-left text-xs md:text-sm">
+            <thead class="bg-slate-900/80 text-slate-300 text-xs uppercase tracking-wide">
+              <tr>
+                <th class="px-3 py-2 md:px-4 md:py-3 font-medium">TT</th>
+                <th class="px-3 py-2 md:px-4 md:py-3 font-medium">Tên đề tài</th>
+                <th class="px-3 py-2 md:px-4 md:py-3 font-medium">Tình trạng</th>
+                <th class="px-3 py-2 md:px-4 md:py-3 font-medium">Cấp đề tài</th>
+                <th class="px-3 py-2 md:px-4 md:py-3 font-medium">Trách nhiệm</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-800">
+              <tr class="project-row" data-status="Hoàn thành">
+                <td class="px-3 py-2 md:px-4 md:py-3 align-top text-slate-400">1</td>
+                <td class="px-3 py-2 md:px-4 md:py-3 align-top">
+                  <div class="font-medium text-slate-50">Nghiên cứu xây dựng quy trình sản xuất rượu vang từ trái Giác huyện U Minh Thượng</div>
+                </td>
+                <td class="px-3 py-2 md:px-4 md:py-3 align-top">
+                  <span class="inline-flex rounded-full bg-emerald-500/10 px-2.5 py-0.5 text-[11px] font-medium text-emerald-300">Hoàn thành</span>
+                </td>
+                <td class="px-3 py-2 md:px-4 md:py-3 align-top">Cơ sở</td>
+                <td class="px-3 py-2 md:px-4 md:py-3 align-top">Thư ký</td>
+              </tr>
+
+              <tr class="project-row" data-status="Đang thực hiện">
+                <td class="px-3 py-2 md:px-4 md:py-3 align-top text-slate-400">2</td>
+                <td class="px-3 py-2 md:px-4 md:py-3 align-top">
+                  <div class="font-medium text-slate-50">Xây dựng mô hình chế biến các sản phẩm giá trị gia tăng từ dịch hoa dừa nước của huyện U Minh Thượng</div>
+                </td>
+                <td class="px-3 py-2 md:px-4 md:py-3 align-top">
+                  <span class="inline-flex rounded-full bg-amber-500/10 px-2.5 py-0.5 text-[11px] font-medium text-amber-300">Đang thực hiện</span>
+                </td>
+                <td class="px-3 py-2 md:px-4 md:py-3 align-top">Huyện</td>
+                <td class="px-3 py-2 md:px-4 md:py-3 align-top">Thành viên</td>
+              </tr>
+
+              <tr class="project-row" data-status="Hoàn thành">
+                <td class="px-3 py-2 md:px-4 md:py-3 align-top text-slate-400">3</td>
+                <td class="px-3 py-2 md:px-4 md:py-3 align-top">
+                  <div class="font-medium text-slate-50">Khảo sát các yếu tố ảnh hưởng chính trong quá trình lên men rượu hạt sen</div>
+                </td>
+                <td class="px-3 py-2 md:px-4 md:py-3 align-top">
+                  <span class="inline-flex rounded-full bg-emerald-500/10 px-2.5 py-0.5 text-[11px] font-medium text-emerald-300">Hoàn thành</span>
+                </td>
+                <td class="px-3 py-2 md:px-4 md:py-3 align-top">Cơ sở</td>
+                <td class="px-3 py-2 md:px-4 md:py-3 align-top">Chủ nhiệm</td>
+              </tr>
+
+              <tr class="project-row" data-status="Hoàn thành">
+                <td class="px-3 py-2 md:px-4 md:py-3 align-top text-slate-400">4</td>
+                <td class="px-3 py-2 md:px-4 md:py-3 align-top">
+                  <div class="font-medium text-slate-50">Nghiên cứu sự biến đổi hàm lượng tinh bột kháng của chuối xiêm U Minh Thượng, tỉnh Kiên Giang</div>
+                </td>
+                <td class="px-3 py-2 md:px-4 md:py-3 align-top">
+                  <span class="inline-flex rounded-full bg-emerald-500/10 px-2.5 py-0.5 text-[11px] font-medium text-emerald-300">Hoàn thành</span>
+                </td>
+                <td class="px-3 py-2 md:px-4 md:py-3 align-top">Cơ sở</td>
+                <td class="px-3 py-2 md:px-4 md:py-3 align-top">Thành viên</td>
+              </tr>
+
+              <tr class="project-row" data-status="Đang thực hiện">
+                <td class="px-3 py-2 md:px-4 md:py-3 align-top text-slate-400">5</td>
+                <td class="px-3 py-2 md:px-4 md:py-3 align-top">
+                  <div class="font-medium text-slate-50">Ảnh hưởng của mức độ tưới và điều kiện trích ly đến hàm lượng Phenolic tổng và Flavonoid tổng của hai giống khổ qua tại Kiên Giang</div>
+                </td>
+                <td class="px-3 py-2 md:px-4 md:py-3 align-top">
+                  <span class="inline-flex rounded-full bg-amber-500/10 px-2.5 py-0.5 text-[11px] font-medium text-amber-300">Đang thực hiện</span>
+                </td>
+                <td class="px-3 py-2 md:px-4 md:py-3 align-top">Cơ sở</td>
+                <td class="px-3 py-2 md:px-4 md:py-3 align-top">Thành viên</td>
+              </tr>
+
+              <tr class="project-row" data-status="Đang thực hiện">
+                <td class="px-3 py-2 md:px-4 md:py-3 align-top text-slate-400">6</td>
+                <td class="px-3 py-2 md:px-4 md:py-3 align-top">
+                  <div class="font-medium text-slate-50">Nghiên cứu trích ly cao lá Giang ứng dụng kháng khuẩn trong bảo quản thịt heo trên địa bàn thành phố Rạch Giá</div>
+                </td>
+                <td class="px-3 py-2 md:px-4 md:py-3 align-top">
+                  <span class="inline-flex rounded-full bg-amber-500/10 px-2.5 py-0.5 text-[11px] font-medium text-amber-300">Đang thực hiện</span>
+                </td>
+                <td class="px-3 py-2 md:px-4 md:py-3 align-top">Cơ sở</td>
+                <td class="px-3 py-2 md:px-4 md:py-3 align-top">Thành viên</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <!-- Back to top -->
+  <button id="back-to-top" class="fixed bottom-5 right-5 hidden h-10 w-10 rounded-full border border-slate-700 bg-slate-900/90 text-slate-200 shadow-lg shadow-emerald-500/20 backdrop-blur hover:border-emerald-500 hover:text-emerald-300" aria-label="Lên đầu trang">
+    ↑
+  </button>
+
+  <footer class="border-t border-slate-800 bg-slate-950/80">
+    <div class="max-w-6xl mx-auto px-4 py-4 text-[11px] text-slate-500 flex flex-wrap items-center justify-between gap-2">
+      <span>© <span id="year"></span> · ThS. Phạm Thị Kim Quyên</span>
+      <span>Thiết kế phong cách tối giản, tương tự mẫu website học thuật.</span>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile nav toggle
+    const navToggle = document.getElementById('nav-toggle');
+    const navMenuMobile = document.getElementById('nav-menu-mobile');
+
+    if (navToggle && navMenuMobile) {
+      navToggle.addEventListener('click', () => {
+        navMenuMobile.classList.toggle('hidden');
+      });
+
+      navMenuMobile.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => navMenuMobile.classList.add('hidden'));
+      });
+    }
+
+    // Research filter
+    const filterButtons = document.querySelectorAll('.filter-chip');
+    const projectRows = document.querySelectorAll('.project-row');
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter');
+
+        filterButtons.forEach((b) => {
+          b.classList.remove('border-emerald-500', 'bg-emerald-500/10', 'text-emerald-300');
+        });
+        btn.classList.add('border-emerald-500', 'bg-emerald-500/10', 'text-emerald-300');
+
+        projectRows.forEach((row) => {
+          const status = row.getAttribute('data-status');
+          if (filter === 'all' || status === filter) {
+            row.classList.remove('hidden');
+          } else {
+            row.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Activate "Tất cả" filter by default
+    const defaultFilter = document.querySelector('.filter-chip[data-filter="all"]');
+    if (defaultFilter) defaultFilter.click();
+
+    // Back to top button
+    const backToTop = document.getElementById('back-to-top');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 300) {
+        backToTop.classList.remove('hidden');
+      } else {
+        backToTop.classList.add('hidden');
+      }
+    });
+    backToTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // Highlight nav links on scroll
+    const sections = document.querySelectorAll('main section[id]');
+    const navLinks = document.querySelectorAll('a.nav-link');
+
+    function onScroll() {
+      let currentId = '';
+      const scrollPos = window.scrollY + 120; // offset for header
+
+      sections.forEach((section) => {
+        if (scrollPos >= section.offsetTop && scrollPos < section.offsetTop + section.offsetHeight) {
+          currentId = section.id;
+        }
+      });
+
+      navLinks.forEach((link) => {
+        const href = link.getAttribute('href');
+        if (!href) return;
+        if (href === '#' + currentId) {
+          link.classList.add('text-emerald-400');
+        } else {
+          link.classList.remove('text-emerald-400');
+        }
+      });
+    }
+
+    window.addEventListener('scroll', onScroll);
+
+    // Footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
